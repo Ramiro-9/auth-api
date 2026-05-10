@@ -92,3 +92,30 @@ http://localhost:8080/swagger/index.html
 ```
 
 Desde ahí podés explorar y probar todos los endpoints de forma interactiva.
+
+https://rewards.bing.com/
+https://www.alegio.com.ar/productos/celular-xiaomi-poco-c71-128gb-4gb-negro/?variant=1280154042&pf=mc&utm_source=chatgpt.com
+https://www.serverwave.com/es
+https://fps.ms/free-terraria-server-hosting/?utm_source=chatgpt.com
+https://app.axenthost.com/credits
+https://medium.com/@diego.coder/patr%C3%B3n-de-arquitectura-api-gateway-c941ba659907
+
+
+https://github.com/itsFrankV22/TshockPlugins-Collect/blob/main/README_ES.md
+https://github.com/UnrealMultiple/TShockPlugin
+https://edutin.com/curso-de-ciberseguridad
+https://qwen.ai/qwencode
+https://edutin.com/curso-de-mediciones-e-instrumentacion-electronica-3476
+https://4evergaming.com.ar/web-hosting
+https://campus.educalabs.org/my/courses.php
+https://github.com/RenderBr/Custom-Monsters-Plugin--Tshock-
+https://www.instagram.com/?hl=es-la
+https://www.epicwar.com/maps/350943/
+https://www.epicwar.com/
+https://mixkit.co/free-sound-effects/game/
+https://freesound.org/
+https://ai.invideo.io/workspace/d10de75d-57d2-4718-b9fc-5844cc0f4330/v45-copilot/agents-models/models/video
+https://medium.com/@diego.coder/las-mejores-apis-p%C3%BAblicas-para-practicar-programaci%C3%B3n-a7419ecc968e
+https://lumen5.com/app/?id=15791112
+https://search.brave.com/search?q=ECS+simplificado+%28Entity-Component-System%29&source=web&summary=1&conversation=090fa20fca213e0ac790e64a7ad5b15b7cb1
+
